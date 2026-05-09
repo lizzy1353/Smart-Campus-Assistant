@@ -1,0 +1,44 @@
+[
+  {
+    "subject": "Mobile App Development",
+    "time": "08:00 AM - 10:00 AM",
+    "room": "Lab 4",
+    "day": "Monday",
+    "instructor": "Dr. Smith"
+  },
+  {
+    "subject": "Database Systems",
+    "time": "10:30 AM - 12:30 PM",
+    "room": "Room 202",
+    "day": "Monday",
+    "instructor": "Prof. Jones"
+  },
+  {
+    "subject": "Human Computer Interaction",
+    "time": "02:00 PM - 04:00 PM",
+    "room": "Lecture Hall A",
+    "day": "Tuesday",
+    "instructor": "Ms. Davis"
+  },
+  {
+    "subject": "Software Engineering",
+    "time": "09:00 AM - 11:00 AM",
+    "room": "Room 105",
+    "day": "Wednesday",
+    "instructor": "Dr. Wilson"
+  },
+  {
+    "subject": "Artificial Intelligence",
+    "time": "11:30 AM - 01:30 PM",
+    "room": "Lab 1",
+    "day": "Thursday",
+    "instructor": "Prof. Miller"
+  },
+  {
+    "subject": "Network Security",
+    "time": "02:00 PM - 04:00 PM",
+    "room": "Room 303",
+    "day": "Friday",
+    "instructor": "Mr. Taylor"
+  }
+]
